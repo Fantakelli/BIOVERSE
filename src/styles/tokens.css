@@ -1,0 +1,38 @@
+:root {
+  /* Палитра Nature Design */
+  --forest: #183B2B;
+  --sage: #71966B;
+  --beige: #E9E4D5;
+  --earth: #D5A66C;
+  --white: #FFFFFF;
+
+  /* Производные */
+  --forest-deep: #0F2A1E;
+  --forest-soft: #24523B;
+  --sage-soft: rgba(113, 150, 107, 0.18);
+  --beige-light: #F2EFE5;
+  --earth-deep: #B98847;
+  --ink: #16281F;
+  --ink-soft: #4A5C52;
+  --line: rgba(24, 59, 43, 0.13);
+
+  /* Радиусы и тени: крупные элементы мягче, мелкие жёстче */
+  --r-s: 10px;
+  --r-m: 16px;
+  --r-l: 24px;
+  --r-xl: 32px;
+  --shadow-s: 0 1px 3px rgba(24, 59, 43, 0.08), 0 1px 2px rgba(24, 59, 43, 0.06);
+  --shadow-m: 0 8px 22px rgba(24, 59, 43, 0.11);
+  --shadow-l: 0 20px 44px rgba(15, 42, 30, 0.28);
+
+  /* Типографика: системные шрифты, чтобы приложение работало без интернета */
+  --font-display: "Iowan Old Style", "Palatino Linotype", "Noto Serif", Georgia, serif;
+  --font-ui: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+  /* Раскладка */
+  --sat: env(safe-area-inset-top, 0px);
+  --sab: env(safe-area-inset-bottom, 0px);
+  --nav-h: 64px;
+  --pad: 18px;
+  --max-w: 640px;
+}

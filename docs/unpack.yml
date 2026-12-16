@@ -1,0 +1,67 @@
+name: Unpack ZIP
+
+# Распаковывает ZIP из корня репозитория, коммитит файлы и проверяет проект.
+on:
+  push:
+    paths:
+      - '*.zip'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Распаковать ZIP из корня репозитория
+        run: |
+          shopt -s nullglob
+          zips=(*.zip)
+          if [ ${#zips[@]} -eq 0 ]; then
+            echo "ZIP-файлов в корне репозитория нет — распаковывать нечего."
+            exit 0
+          fi
+          for z in "${zips[@]}"; do
+            echo "Распаковка: $z"
+            tmp="$(mktemp -d)"
+            unzip -q -o "$z" -d "$tmp"
+            rm -rf "$tmp/__MACOSX"
+            entries=("$tmp"/* "$tmp"/.[!.]*)
+            if [ ${#entries[@]} -eq 1 ] && [ -d "${entries[0]}" ]; then
+              src="${entries[0]}"
+            else
+              src="$tmp"
+            fi
+            rm -rf "$src/.github" "$src/.git"
+            cp -a "$src"/. .
+            git rm -q -f -- "$z"
+          done
+
+      - name: Закоммитить результат
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Изменений нет."
+          else
+            git commit -m "Unpack BIOVERSE project from ZIP"
+            git push
+          fi
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Проверка данных и сборка
+        run: |
+          if [ ! -f package.json ]; then
+            echo "package.json не найден — проверку пропускаю."
+            exit 0
+          fi
+          npm install --no-audit --no-fund
+          npm run validate
+          npm run build
