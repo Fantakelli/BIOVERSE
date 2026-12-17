@@ -12,13 +12,34 @@
       "tagline": "Социальный хищник Северного полушария, живущий семейными стаями.",
       "summary": "Волк — крупнейший современный представитель семейства псовых. Живёт семейными стаями, в которых обычно размножается одна пара, а остальные члены — их потомство. Отлично бегает, чует добычу на большом расстоянии и общается воем, позами и запахами.",
       "classification": {
-        "kingdom": ["Animalia", "Животные"],
-        "phylum": ["Chordata", "Хордовые"],
-        "class": ["Mammalia", "Млекопитающие"],
-        "order": ["Carnivora", "Хищные"],
-        "family": ["Canidae", "Псовые"],
-        "genus": ["Canis", "Волки"],
-        "species": ["Canis lupus", "Волк"]
+        "kingdom": [
+          "Animalia",
+          "Животные"
+        ],
+        "phylum": [
+          "Chordata",
+          "Хордовые"
+        ],
+        "class": [
+          "Mammalia",
+          "Млекопитающие"
+        ],
+        "order": [
+          "Carnivora",
+          "Хищные"
+        ],
+        "family": [
+          "Canidae",
+          "Псовые"
+        ],
+        "genus": [
+          "Canis",
+          "Волки"
+        ],
+        "species": [
+          "Canis lupus",
+          "Волк"
+        ]
       },
       "origin": "Псовые возникли в Северной Америке, род Canis сформировался в конце неогена. Современный волк — вид плейстоцена, широко расселившийся по Евразии и Северной Америке.",
       "evolution": "Домашняя собака произошла от древней популяции волков, а не от современного волка. Волки хорошо приспособились к разным климатам — от тундры до полупустынь.",
@@ -39,19 +60,77 @@
       "anatomy": {
         "model": null,
         "structures": [
-          { "id": "coat", "nameRu": "Шерстяной покров", "layer": "external", "function": "Подшёрсток сохраняет тепло, длинные остевые волосы защищают от влаги." },
-          { "id": "skull", "nameRu": "Череп и зубы", "layer": "skeleton", "function": "42 зуба: клыки удерживают добычу, хищные зубы разрезают мясо." },
-          { "id": "limb-bones", "nameRu": "Кости конечностей", "layer": "skeleton", "function": "Вытянутые кости лап обеспечивают длинный шаг и выносливый бег." },
-          { "id": "limb-muscles", "nameRu": "Мышцы конечностей", "layer": "muscles", "function": "Дают силу и выносливость при беге рысью на большие расстояния." },
-          { "id": "stomach", "nameRu": "Желудок", "layer": "organs", "function": "Растяжимый: позволяет съесть много мяса за один раз." },
-          { "id": "heart", "nameRu": "Сердце", "layer": "circulatory", "function": "Четырёхкамерное: артериальная и венозная кровь не смешиваются." },
-          { "id": "brain", "nameRu": "Головной мозг", "layer": "nervous", "function": "Управляет поведением стаи; хорошо развиты центры обоняния и слуха." }
+          {
+            "id": "coat",
+            "nameRu": "Шерстяной покров",
+            "layer": "external",
+            "function": "Подшёрсток сохраняет тепло, длинные остевые волосы защищают от влаги."
+          },
+          {
+            "id": "skull",
+            "nameRu": "Череп и зубы",
+            "layer": "skeleton",
+            "function": "42 зуба: клыки удерживают добычу, хищные зубы разрезают мясо."
+          },
+          {
+            "id": "limb-bones",
+            "nameRu": "Кости конечностей",
+            "layer": "skeleton",
+            "function": "Вытянутые кости лап обеспечивают длинный шаг и выносливый бег."
+          },
+          {
+            "id": "limb-muscles",
+            "nameRu": "Мышцы конечностей",
+            "layer": "muscles",
+            "function": "Дают силу и выносливость при беге рысью на большие расстояния."
+          },
+          {
+            "id": "stomach",
+            "nameRu": "Желудок",
+            "layer": "organs",
+            "function": "Растяжимый: позволяет съесть много мяса за один раз."
+          },
+          {
+            "id": "heart",
+            "nameRu": "Сердце",
+            "layer": "circulatory",
+            "function": "Четырёхкамерное: артериальная и венозная кровь не смешиваются."
+          },
+          {
+            "id": "brain",
+            "nameRu": "Головной мозг",
+            "layer": "nervous",
+            "function": "Управляет поведением стаи; хорошо развиты центры обоняния и слуха."
+          }
         ]
       },
       "sources": [
-        { "title": "Catalogue of Life", "url": "https://www.catalogueoflife.org" },
-        { "title": "Animal Diversity Web (University of Michigan)", "url": "https://animaldiversity.org" },
-        { "title": "IUCN Red List", "url": "https://www.iucnredlist.org" }
+        {
+          "title": "Catalogue of Life",
+          "url": "https://www.catalogueoflife.org"
+        },
+        {
+          "title": "Animal Diversity Web (University of Michigan)",
+          "url": "https://animaldiversity.org"
+        },
+        {
+          "title": "IUCN Red List",
+          "url": "https://www.iucnredlist.org"
+        }
+      ],
+      "keyFacts": [
+        {
+          "label": "Масса",
+          "value": "обычно 30–50 кг"
+        },
+        {
+          "label": "Ареал",
+          "value": "Евразия и Северная Америка"
+        },
+        {
+          "label": "Образ жизни",
+          "value": "семейные стаи"
+        }
       ]
     },
     {
@@ -65,13 +144,34 @@
       "tagline": "Одомашненный хищник, спутник человека около 10 тысяч лет.",
       "summary": "Домашняя кошка — одомашненная форма диких кошек. Это облигатный хищник с гибким телом, втяжными когтями и отличным зрением в сумерках. Большую часть суток кошки спят, экономя энергию для коротких охотничьих рывков.",
       "classification": {
-        "kingdom": ["Animalia", "Животные"],
-        "phylum": ["Chordata", "Хордовые"],
-        "class": ["Mammalia", "Млекопитающие"],
-        "order": ["Carnivora", "Хищные"],
-        "family": ["Felidae", "Кошачьи"],
-        "genus": ["Felis", "Кошки"],
-        "species": ["Felis catus", "Домашняя кошка"]
+        "kingdom": [
+          "Animalia",
+          "Животные"
+        ],
+        "phylum": [
+          "Chordata",
+          "Хордовые"
+        ],
+        "class": [
+          "Mammalia",
+          "Млекопитающие"
+        ],
+        "order": [
+          "Carnivora",
+          "Хищные"
+        ],
+        "family": [
+          "Felidae",
+          "Кошачьи"
+        ],
+        "genus": [
+          "Felis",
+          "Кошки"
+        ],
+        "species": [
+          "Felis catus",
+          "Домашняя кошка"
+        ]
       },
       "origin": "Генетические данные указывают на одомашнивание африканской дикой кошки (Felis lybica) на Ближнем Востоке примерно 10 тысяч лет назад, когда люди начали выращивать зерно.",
       "evolution": "Кошки, вероятно, сами «приблизились» к поселениям, где грызуны портили запасы зерна. Селекция на внешность — относительно недавний процесс, поэтому домашние кошки сохранили многие черты диких предков.",
@@ -92,17 +192,67 @@
       "anatomy": {
         "model": null,
         "structures": [
-          { "id": "whiskers", "nameRu": "Вибриссы (усы)", "layer": "external", "function": "Чувствительные волоски, передающие информацию о предметах рядом с мордой." },
-          { "id": "claws", "nameRu": "Втяжные когти", "layer": "external", "function": "Прячутся в чехлы и выпускаются при охоте и лазании." },
-          { "id": "spine", "nameRu": "Позвоночник", "layer": "skeleton", "function": "Очень гибкий: позволяет изгибаться и приземляться на лапы." },
-          { "id": "leg-muscles", "nameRu": "Мышцы задних лап", "layer": "muscles", "function": "Обеспечивают мощный прыжок и быстрый рывок." },
-          { "id": "eye", "nameRu": "Глаз", "layer": "nervous", "function": "Вертикальный зрачок и тапетум помогают видеть в сумерках." },
-          { "id": "heart", "nameRu": "Сердце", "layer": "circulatory", "function": "Четырёхкамерное сердце, как у всех млекопитающих." }
+          {
+            "id": "whiskers",
+            "nameRu": "Вибриссы (усы)",
+            "layer": "external",
+            "function": "Чувствительные волоски, передающие информацию о предметах рядом с мордой."
+          },
+          {
+            "id": "claws",
+            "nameRu": "Втяжные когти",
+            "layer": "external",
+            "function": "Прячутся в чехлы и выпускаются при охоте и лазании."
+          },
+          {
+            "id": "spine",
+            "nameRu": "Позвоночник",
+            "layer": "skeleton",
+            "function": "Очень гибкий: позволяет изгибаться и приземляться на лапы."
+          },
+          {
+            "id": "leg-muscles",
+            "nameRu": "Мышцы задних лап",
+            "layer": "muscles",
+            "function": "Обеспечивают мощный прыжок и быстрый рывок."
+          },
+          {
+            "id": "eye",
+            "nameRu": "Глаз",
+            "layer": "nervous",
+            "function": "Вертикальный зрачок и тапетум помогают видеть в сумерках."
+          },
+          {
+            "id": "heart",
+            "nameRu": "Сердце",
+            "layer": "circulatory",
+            "function": "Четырёхкамерное сердце, как у всех млекопитающих."
+          }
         ]
       },
       "sources": [
-        { "title": "Catalogue of Life", "url": "https://www.catalogueoflife.org" },
-        { "title": "Animal Diversity Web (University of Michigan)", "url": "https://animaldiversity.org" }
+        {
+          "title": "Catalogue of Life",
+          "url": "https://www.catalogueoflife.org"
+        },
+        {
+          "title": "Animal Diversity Web (University of Michigan)",
+          "url": "https://animaldiversity.org"
+        }
+      ],
+      "keyFacts": [
+        {
+          "label": "Масса",
+          "value": "обычно 3–5 кг"
+        },
+        {
+          "label": "Одомашнена",
+          "value": "около 10 тыс. лет назад"
+        },
+        {
+          "label": "Питание",
+          "value": "облигатный хищник"
+        }
       ]
     },
     {
@@ -116,13 +266,34 @@
       "tagline": "Одна из самых крупных и сильных хищных птиц Северного полушария.",
       "summary": "«Орёл» — общее название нескольких родов хищных птиц. В приложении показан беркут — классический представитель орлов. Это крупная птица с размахом крыльев около двух метров, которая высматривает добычу в полёте и атакует с большой скоростью.",
       "classification": {
-        "kingdom": ["Animalia", "Животные"],
-        "phylum": ["Chordata", "Хордовые"],
-        "class": ["Aves", "Птицы"],
-        "order": ["Accipitriformes", "Ястребообразные"],
-        "family": ["Accipitridae", "Ястребиные"],
-        "genus": ["Aquila", "Орлы"],
-        "species": ["Aquila chrysaetos", "Беркут"]
+        "kingdom": [
+          "Animalia",
+          "Животные"
+        ],
+        "phylum": [
+          "Chordata",
+          "Хордовые"
+        ],
+        "class": [
+          "Aves",
+          "Птицы"
+        ],
+        "order": [
+          "Accipitriformes",
+          "Ястребообразные"
+        ],
+        "family": [
+          "Accipitridae",
+          "Ястребиные"
+        ],
+        "genus": [
+          "Aquila",
+          "Орлы"
+        ],
+        "species": [
+          "Aquila chrysaetos",
+          "Беркут"
+        ]
       },
       "origin": "Птицы происходят от пернатых динозавров-теропод. Орлы рода Aquila — относительно древняя группа хищных птиц Старого Света.",
       "evolution": "Приспособления к хищничеству в воздухе — мощный клюв, цепкие когти, острое зрение и широкие крылья для парения — развились у ястребиных независимо в разных линиях.",
@@ -143,18 +314,71 @@
       "anatomy": {
         "model": null,
         "structures": [
-          { "id": "beak", "nameRu": "Клюв", "layer": "external", "function": "Крючковатый клюв разрывает добычу." },
-          { "id": "wing", "nameRu": "Крыло", "layer": "external", "function": "Широкое крыло с «пальцевидными» маховыми перьями для парения." },
-          { "id": "keel", "nameRu": "Киль грудины", "layer": "skeleton", "function": "Выступ грудины, к которому крепятся мощные грудные мышцы." },
-          { "id": "pectoral", "nameRu": "Грудные мышцы", "layer": "muscles", "function": "Приводят крылья в движение." },
-          { "id": "heart", "nameRu": "Сердце", "layer": "circulatory", "function": "Четырёхкамерное, обеспечивает высокий обмен веществ в полёте." },
-          { "id": "eye", "nameRu": "Глаз", "layer": "nervous", "function": "Крупный глаз с плотным расположением светочувствительных клеток." }
+          {
+            "id": "beak",
+            "nameRu": "Клюв",
+            "layer": "external",
+            "function": "Крючковатый клюв разрывает добычу."
+          },
+          {
+            "id": "wing",
+            "nameRu": "Крыло",
+            "layer": "external",
+            "function": "Широкое крыло с «пальцевидными» маховыми перьями для парения."
+          },
+          {
+            "id": "keel",
+            "nameRu": "Киль грудины",
+            "layer": "skeleton",
+            "function": "Выступ грудины, к которому крепятся мощные грудные мышцы."
+          },
+          {
+            "id": "pectoral",
+            "nameRu": "Грудные мышцы",
+            "layer": "muscles",
+            "function": "Приводят крылья в движение."
+          },
+          {
+            "id": "heart",
+            "nameRu": "Сердце",
+            "layer": "circulatory",
+            "function": "Четырёхкамерное, обеспечивает высокий обмен веществ в полёте."
+          },
+          {
+            "id": "eye",
+            "nameRu": "Глаз",
+            "layer": "nervous",
+            "function": "Крупный глаз с плотным расположением светочувствительных клеток."
+          }
         ]
       },
       "sources": [
-        { "title": "Catalogue of Life", "url": "https://www.catalogueoflife.org" },
-        { "title": "Animal Diversity Web (University of Michigan)", "url": "https://animaldiversity.org" },
-        { "title": "IUCN Red List", "url": "https://www.iucnredlist.org" }
+        {
+          "title": "Catalogue of Life",
+          "url": "https://www.catalogueoflife.org"
+        },
+        {
+          "title": "Animal Diversity Web (University of Michigan)",
+          "url": "https://animaldiversity.org"
+        },
+        {
+          "title": "IUCN Red List",
+          "url": "https://www.iucnredlist.org"
+        }
+      ],
+      "keyFacts": [
+        {
+          "label": "Размах крыльев",
+          "value": "1,8–2,3 м"
+        },
+        {
+          "label": "Питание",
+          "value": "хищник"
+        },
+        {
+          "label": "Ареал",
+          "value": "Северное полушарие"
+        }
       ]
     },
     {
@@ -168,13 +392,34 @@
       "tagline": "Крупная хрящевая рыба, вершина пищевой цепи прибрежных морей.",
       "summary": "«Акула» — не вид, а целая группа хрящевых рыб. Для знакомства выбрана большая белая акула — один из самых известных видов. Её скелет состоит из хряща, а зубы постоянно сменяются.",
       "classification": {
-        "kingdom": ["Animalia", "Животные"],
-        "phylum": ["Chordata", "Хордовые"],
-        "class": ["Chondrichthyes", "Хрящевые рыбы"],
-        "order": ["Lamniformes", "Ламнообразные"],
-        "family": ["Lamnidae", "Сельдевые акулы"],
-        "genus": ["Carcharodon", "Белые акулы"],
-        "species": ["Carcharodon carcharias", "Большая белая акула"]
+        "kingdom": [
+          "Animalia",
+          "Животные"
+        ],
+        "phylum": [
+          "Chordata",
+          "Хордовые"
+        ],
+        "class": [
+          "Chondrichthyes",
+          "Хрящевые рыбы"
+        ],
+        "order": [
+          "Lamniformes",
+          "Ламнообразные"
+        ],
+        "family": [
+          "Lamnidae",
+          "Сельдевые акулы"
+        ],
+        "genus": [
+          "Carcharodon",
+          "Белые акулы"
+        ],
+        "species": [
+          "Carcharodon carcharias",
+          "Большая белая акула"
+        ]
       },
       "origin": "Хрящевые рыбы существуют более 400 миллионов лет. Современные акулы — древняя и успешная линия, пережившая несколько массовых вымираний.",
       "evolution": "Происхождение рода Carcharodon и его связь с вымершим мегалодоном — предмет научных дискуссий, поэтому однозначных утверждений здесь не делается.",
@@ -195,19 +440,77 @@
       "anatomy": {
         "model": null,
         "structures": [
-          { "id": "dorsal-fin", "nameRu": "Спинной плавник", "layer": "external", "function": "Стабилизирует тело при движении." },
-          { "id": "gill-slits", "nameRu": "Жаберные щели", "layer": "external", "function": "Выводят воду после газообмена в жабрах." },
-          { "id": "cartilage", "nameRu": "Хрящевой скелет", "layer": "skeleton", "function": "Лёгкий и прочный каркас тела." },
-          { "id": "teeth", "nameRu": "Зубы", "layer": "skeleton", "function": "Треугольные зубы с зазубренным краем срезают куски добычи." },
-          { "id": "liver", "nameRu": "Печень", "layer": "organs", "function": "Богата жирами, помогает поддерживать плавучесть." },
-          { "id": "heart", "nameRu": "Сердце", "layer": "circulatory", "function": "Двухкамерное: кровь проходит через жабры и далее по телу." },
-          { "id": "lorenzini", "nameRu": "Ампулы Лоренцини", "layer": "nervous", "function": "Электрорецепторы для обнаружения добычи." }
+          {
+            "id": "dorsal-fin",
+            "nameRu": "Спинной плавник",
+            "layer": "external",
+            "function": "Стабилизирует тело при движении."
+          },
+          {
+            "id": "gill-slits",
+            "nameRu": "Жаберные щели",
+            "layer": "external",
+            "function": "Выводят воду после газообмена в жабрах."
+          },
+          {
+            "id": "cartilage",
+            "nameRu": "Хрящевой скелет",
+            "layer": "skeleton",
+            "function": "Лёгкий и прочный каркас тела."
+          },
+          {
+            "id": "teeth",
+            "nameRu": "Зубы",
+            "layer": "skeleton",
+            "function": "Треугольные зубы с зазубренным краем срезают куски добычи."
+          },
+          {
+            "id": "liver",
+            "nameRu": "Печень",
+            "layer": "organs",
+            "function": "Богата жирами, помогает поддерживать плавучесть."
+          },
+          {
+            "id": "heart",
+            "nameRu": "Сердце",
+            "layer": "circulatory",
+            "function": "Двухкамерное: кровь проходит через жабры и далее по телу."
+          },
+          {
+            "id": "lorenzini",
+            "nameRu": "Ампулы Лоренцини",
+            "layer": "nervous",
+            "function": "Электрорецепторы для обнаружения добычи."
+          }
         ]
       },
       "sources": [
-        { "title": "Catalogue of Life", "url": "https://www.catalogueoflife.org" },
-        { "title": "Animal Diversity Web (University of Michigan)", "url": "https://animaldiversity.org" },
-        { "title": "IUCN Red List", "url": "https://www.iucnredlist.org" }
+        {
+          "title": "Catalogue of Life",
+          "url": "https://www.catalogueoflife.org"
+        },
+        {
+          "title": "Animal Diversity Web (University of Michigan)",
+          "url": "https://animaldiversity.org"
+        },
+        {
+          "title": "IUCN Red List",
+          "url": "https://www.iucnredlist.org"
+        }
+      ],
+      "keyFacts": [
+        {
+          "label": "Длина",
+          "value": "обычно 3,5–5 м"
+        },
+        {
+          "label": "Скелет",
+          "value": "хрящевой"
+        },
+        {
+          "label": "Жизнь",
+          "value": "до 70 лет (оценка)"
+        }
       ]
     }
   ]

@@ -4,8 +4,8 @@ import './styles/components.css';
 import './styles/pages.css';
 import { setLanguage, t } from './i18n/index.js';
 import { loadData } from './data/repository.js';
-import { bottomNav } from './components/bottom-nav.js';
-import { toggleFav } from './services/favorites.js';
+import { bottomNav, updateFavBadge } from './components/bottom-nav.js';
+import { toggleFavDetailed, addFav, subscribe } from './services/favorites.js';
 import { toast } from './components/toast.js';
 import { startRouter, rerender, parseHash } from './router.js';
 import { esc } from './utils/dom.js';
@@ -38,9 +38,16 @@ document.addEventListener('click', (e) => {
   if (action === 'fav') {
     e.preventDefault();
     const id = el.dataset.id;
-    const on = toggleFav(id);
+    const { on, index } = toggleFavDetailed(id);
     syncFavButtons(id, on);
-    toast(t(on ? 'fav.added' : 'fav.removed'));
+    if (on) {
+      toast(t('fav.added'));
+    } else {
+      toast(t('fav.removed'), {
+        action: t('fav.undo'),
+        onAction: () => { addFav(id, index); syncFavButtons(id, true); if (parseHash().path === '/favorites') rerender(); },
+      });
+    }
     if (parseHash().path === '/favorites') rerender();
   } else if (action === 'back') {
     if (window.history.length > 1) window.history.back();
@@ -49,6 +56,10 @@ document.addEventListener('click', (e) => {
     location.reload();
   }
 });
+
+// Страницы просят перерисовать себя (например, избранное после сортировки).
+document.addEventListener('bioverse:rerender', () => rerender());
+subscribe((n) => updateFavBadge(n));
 
 // Закрываем подсказки поиска при касании вне поля.
 document.addEventListener('click', (e) => {

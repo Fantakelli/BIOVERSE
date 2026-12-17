@@ -12,13 +12,34 @@
       "tagline": "Бактерия кишечника и главный модельный организм молекулярной биологии.",
       "summary": "Кишечная палочка — грамотрицательная палочковидная бактерия размером порядка 2 мкм. Большинство штаммов безвредны и живут в кишечнике человека и животных, но некоторые вызывают болезни. E. coli — одна из самых изученных клеток на Земле.",
       "classification": {
-        "domain": ["Bacteria", "Бактерии"],
-        "phylum": ["Pseudomonadota", null],
-        "class": ["Gammaproteobacteria", "Гаммапротеобактерии"],
-        "order": ["Enterobacterales", null],
-        "family": ["Enterobacteriaceae", "Энтеробактерии"],
-        "genus": ["Escherichia", "Эшерихия"],
-        "species": ["Escherichia coli", "Кишечная палочка"]
+        "domain": [
+          "Bacteria",
+          "Бактерии"
+        ],
+        "phylum": [
+          "Pseudomonadota",
+          null
+        ],
+        "class": [
+          "Gammaproteobacteria",
+          "Гаммапротеобактерии"
+        ],
+        "order": [
+          "Enterobacterales",
+          null
+        ],
+        "family": [
+          "Enterobacteriaceae",
+          "Энтеробактерии"
+        ],
+        "genus": [
+          "Escherichia",
+          "Эшерихия"
+        ],
+        "species": [
+          "Escherichia coli",
+          "Кишечная палочка"
+        ]
       },
       "classificationNote": "Тип Pseudomonadota ранее назывался Proteobacteria.",
       "origin": "Описана немецко-австрийским педиатром Теодором Эшерихом в 1885 году.",
@@ -40,19 +61,77 @@
       "anatomy": {
         "model": null,
         "structures": [
-          { "id": "outer-membrane", "nameRu": "Внешняя мембрана и клеточная стенка", "layer": "wall", "function": "Защищает клетку и сохраняет её форму." },
-          { "id": "cell-membrane", "nameRu": "Цитоплазматическая мембрана", "layer": "membrane", "function": "Регулирует прохождение веществ в клетку и из неё." },
-          { "id": "cytoplasm", "nameRu": "Цитоплазма", "layer": "cytoplasm", "function": "Внутренняя среда, в которой идут реакции обмена веществ." },
-          { "id": "nucleoid", "nameRu": "Нуклеоид", "layer": "nucleoid", "function": "Область клетки с кольцевой ДНК; ядерной оболочки нет." },
-          { "id": "ribosomes", "nameRu": "Рибосомы", "layer": "ribosomes", "function": "Синтезируют белки." },
-          { "id": "flagella", "nameRu": "Жгутики", "layer": "appendages", "function": "Вращаются и обеспечивают движение клетки." },
-          { "id": "fimbriae", "nameRu": "Фимбрии", "layer": "appendages", "function": "Помогают прикрепляться к поверхностям." }
+          {
+            "id": "outer-membrane",
+            "nameRu": "Внешняя мембрана и клеточная стенка",
+            "layer": "wall",
+            "function": "Защищает клетку и сохраняет её форму."
+          },
+          {
+            "id": "cell-membrane",
+            "nameRu": "Цитоплазматическая мембрана",
+            "layer": "membrane",
+            "function": "Регулирует прохождение веществ в клетку и из неё."
+          },
+          {
+            "id": "cytoplasm",
+            "nameRu": "Цитоплазма",
+            "layer": "cytoplasm",
+            "function": "Внутренняя среда, в которой идут реакции обмена веществ."
+          },
+          {
+            "id": "nucleoid",
+            "nameRu": "Нуклеоид",
+            "layer": "nucleoid",
+            "function": "Область клетки с кольцевой ДНК; ядерной оболочки нет."
+          },
+          {
+            "id": "ribosomes",
+            "nameRu": "Рибосомы",
+            "layer": "ribosomes",
+            "function": "Синтезируют белки."
+          },
+          {
+            "id": "flagella",
+            "nameRu": "Жгутики",
+            "layer": "appendages",
+            "function": "Вращаются и обеспечивают движение клетки."
+          },
+          {
+            "id": "fimbriae",
+            "nameRu": "Фимбрии",
+            "layer": "appendages",
+            "function": "Помогают прикрепляться к поверхностям."
+          }
         ]
       },
       "sources": [
-        { "title": "NCBI Taxonomy", "url": "https://www.ncbi.nlm.nih.gov/taxonomy" },
-        { "title": "LPSN — List of Prokaryotic names with Standing in Nomenclature", "url": "https://lpsn.dsmz.de" },
-        { "title": "Catalogue of Life", "url": "https://www.catalogueoflife.org" }
+        {
+          "title": "NCBI Taxonomy",
+          "url": "https://www.ncbi.nlm.nih.gov/taxonomy"
+        },
+        {
+          "title": "LPSN — List of Prokaryotic names with Standing in Nomenclature",
+          "url": "https://lpsn.dsmz.de"
+        },
+        {
+          "title": "Catalogue of Life",
+          "url": "https://www.catalogueoflife.org"
+        }
+      ],
+      "keyFacts": [
+        {
+          "label": "Размер",
+          "value": "около 2 мкм в длину"
+        },
+        {
+          "label": "Геном",
+          "value": "около 4,6 млн пар оснований"
+        },
+        {
+          "label": "Деление",
+          "value": "до 1 раза в 20 мин"
+        }
       ]
     }
   ]

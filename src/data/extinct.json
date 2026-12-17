@@ -12,13 +12,34 @@
       "tagline": "Крупный хищный динозавр конца мелового периода.",
       "summary": "Тираннозавр — один из крупнейших наземных хищников в истории Земли. Известен по ископаемым остаткам из Северной Америки. Это двуногий теропод с огромным черепом, мощными челюстями и очень короткими передними конечностями.",
       "classification": {
-        "kingdom": ["Animalia", "Животные"],
-        "phylum": ["Chordata", "Хордовые"],
-        "class": ["Sauropsida", "Зауропсиды"],
-        "order": ["Saurischia", "Ящеротазовые"],
-        "family": ["Tyrannosauridae", "Тираннозавриды"],
-        "genus": ["Tyrannosaurus", "Тираннозавр"],
-        "species": ["Tyrannosaurus rex", "Тираннозавр рекс"]
+        "kingdom": [
+          "Animalia",
+          "Животные"
+        ],
+        "phylum": [
+          "Chordata",
+          "Хордовые"
+        ],
+        "class": [
+          "Sauropsida",
+          "Зауропсиды"
+        ],
+        "order": [
+          "Saurischia",
+          "Ящеротазовые"
+        ],
+        "family": [
+          "Tyrannosauridae",
+          "Тираннозавриды"
+        ],
+        "genus": [
+          "Tyrannosaurus",
+          "Тираннозавр"
+        ],
+        "species": [
+          "Tyrannosaurus rex",
+          "Тираннозавр рекс"
+        ]
       },
       "classificationNote": "Динозавры — клада в составе зауропсид; в традиционной системе их относят к классу рептилий.",
       "origin": "Жил в самом конце мелового периода, примерно 68–66 миллионов лет назад, на западе Северной Америки.",
@@ -41,17 +62,73 @@
       "anatomy": {
         "model": null,
         "structures": [
-          { "id": "skull", "nameRu": "Череп", "layer": "skeleton", "function": "Огромный череп с мощными челюстями и крупными зубами.", "certainty": "confirmed" },
-          { "id": "teeth", "nameRu": "Зубы", "layer": "skeleton", "function": "Толстые зубы, способные дробить кости.", "certainty": "confirmed" },
-          { "id": "forelimbs", "nameRu": "Передние конечности", "layer": "skeleton", "function": "Короткие, с двумя пальцами; точная функция обсуждается.", "certainty": "confirmed" },
-          { "id": "jaw-muscles", "nameRu": "Челюстные мышцы", "layer": "muscles", "function": "Обеспечивали очень сильный укус (расположение выведено по родственным формам).", "certainty": "inferred" },
-          { "id": "skin", "nameRu": "Кожный покров", "layer": "external", "function": "Участки отпечатков показывают чешую; наличие перьев не подтверждено.", "certainty": "inferred" },
-          { "id": "heart", "nameRu": "Сердце", "layer": "circulatory", "function": "Реконструировано по современным родственникам (птицы, крокодилы).", "certainty": "hypothetical" }
+          {
+            "id": "skull",
+            "nameRu": "Череп",
+            "layer": "skeleton",
+            "function": "Огромный череп с мощными челюстями и крупными зубами.",
+            "certainty": "confirmed"
+          },
+          {
+            "id": "teeth",
+            "nameRu": "Зубы",
+            "layer": "skeleton",
+            "function": "Толстые зубы, способные дробить кости.",
+            "certainty": "confirmed"
+          },
+          {
+            "id": "forelimbs",
+            "nameRu": "Передние конечности",
+            "layer": "skeleton",
+            "function": "Короткие, с двумя пальцами; точная функция обсуждается.",
+            "certainty": "confirmed"
+          },
+          {
+            "id": "jaw-muscles",
+            "nameRu": "Челюстные мышцы",
+            "layer": "muscles",
+            "function": "Обеспечивали очень сильный укус (расположение выведено по родственным формам).",
+            "certainty": "inferred"
+          },
+          {
+            "id": "skin",
+            "nameRu": "Кожный покров",
+            "layer": "external",
+            "function": "Участки отпечатков показывают чешую; наличие перьев не подтверждено.",
+            "certainty": "inferred"
+          },
+          {
+            "id": "heart",
+            "nameRu": "Сердце",
+            "layer": "circulatory",
+            "function": "Реконструировано по современным родственникам (птицы, крокодилы).",
+            "certainty": "hypothetical"
+          }
         ]
       },
       "sources": [
-        { "title": "Paleobiology Database", "url": "https://paleobiodb.org" },
-        { "title": "Encyclopaedia Britannica", "url": "https://www.britannica.com" }
+        {
+          "title": "Paleobiology Database",
+          "url": "https://paleobiodb.org"
+        },
+        {
+          "title": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com"
+        }
+      ],
+      "keyFacts": [
+        {
+          "label": "Жил",
+          "value": "68–66 млн лет назад"
+        },
+        {
+          "label": "Длина",
+          "value": "до 12–13 м"
+        },
+        {
+          "label": "Период",
+          "value": "поздний мел"
+        }
       ]
     },
     {
@@ -65,13 +142,34 @@
       "tagline": "Ледниковый слон с густой шерстью и изогнутыми бивнями.",
       "summary": "Шерстистый мамонт — вымерший родственник современных слонов, приспособленный к холодному климату. Известен не только по костям, но и по замёрзшим тушам с сохранившимися мягкими тканями, шерстью и содержимым желудка.",
       "classification": {
-        "kingdom": ["Animalia", "Животные"],
-        "phylum": ["Chordata", "Хордовые"],
-        "class": ["Mammalia", "Млекопитающие"],
-        "order": ["Proboscidea", "Хоботные"],
-        "family": ["Elephantidae", "Слоновые"],
-        "genus": ["Mammuthus", "Мамонты"],
-        "species": ["Mammuthus primigenius", "Шерстистый мамонт"]
+        "kingdom": [
+          "Animalia",
+          "Животные"
+        ],
+        "phylum": [
+          "Chordata",
+          "Хордовые"
+        ],
+        "class": [
+          "Mammalia",
+          "Млекопитающие"
+        ],
+        "order": [
+          "Proboscidea",
+          "Хоботные"
+        ],
+        "family": [
+          "Elephantidae",
+          "Слоновые"
+        ],
+        "genus": [
+          "Mammuthus",
+          "Мамонты"
+        ],
+        "species": [
+          "Mammuthus primigenius",
+          "Шерстистый мамонт"
+        ]
       },
       "origin": "Мамонты возникли в Африке; шерстистый мамонт сформировался в Евразии в плейстоцене.",
       "evolution": "Генетические исследования показывают, что ближайший современный родственник мамонта — азиатский слон, а не африканский. Основные популяции исчезли около 10 тысяч лет назад; последние мамонты жили на острове Врангеля примерно до 4 тысяч лет назад.",
@@ -93,18 +191,77 @@
       "anatomy": {
         "model": null,
         "structures": [
-          { "id": "tusks", "nameRu": "Бивни", "layer": "skeleton", "function": "Видоизменённые резцы; использовались для борьбы, а также для добычи корма.", "certainty": "confirmed" },
-          { "id": "skull", "nameRu": "Череп", "layer": "skeleton", "function": "Высокий куполообразный череп с мощными жевательными зубами.", "certainty": "confirmed" },
-          { "id": "fur", "nameRu": "Шерсть и подшёрсток", "layer": "external", "function": "Защита от холода; сохранилась на мёрзлых тушах.", "certainty": "confirmed" },
-          { "id": "fat", "nameRu": "Подкожный жир", "layer": "external", "function": "Слой жира для утепления.", "certainty": "confirmed" },
-          { "id": "trunk", "nameRu": "Хобот", "layer": "muscles", "function": "Мышечный орган для захвата корма; строение выведено по слонам.", "certainty": "inferred" },
-          { "id": "heart", "nameRu": "Сердце", "layer": "circulatory", "function": "Крупное четырёхкамерное сердце; детали реконструированы по слонам.", "certainty": "inferred" }
+          {
+            "id": "tusks",
+            "nameRu": "Бивни",
+            "layer": "skeleton",
+            "function": "Видоизменённые резцы; использовались для борьбы, а также для добычи корма.",
+            "certainty": "confirmed"
+          },
+          {
+            "id": "skull",
+            "nameRu": "Череп",
+            "layer": "skeleton",
+            "function": "Высокий куполообразный череп с мощными жевательными зубами.",
+            "certainty": "confirmed"
+          },
+          {
+            "id": "fur",
+            "nameRu": "Шерсть и подшёрсток",
+            "layer": "external",
+            "function": "Защита от холода; сохранилась на мёрзлых тушах.",
+            "certainty": "confirmed"
+          },
+          {
+            "id": "fat",
+            "nameRu": "Подкожный жир",
+            "layer": "external",
+            "function": "Слой жира для утепления.",
+            "certainty": "confirmed"
+          },
+          {
+            "id": "trunk",
+            "nameRu": "Хобот",
+            "layer": "muscles",
+            "function": "Мышечный орган для захвата корма; строение выведено по слонам.",
+            "certainty": "inferred"
+          },
+          {
+            "id": "heart",
+            "nameRu": "Сердце",
+            "layer": "circulatory",
+            "function": "Крупное четырёхкамерное сердце; детали реконструированы по слонам.",
+            "certainty": "inferred"
+          }
         ]
       },
       "sources": [
-        { "title": "Paleobiology Database", "url": "https://paleobiodb.org" },
-        { "title": "Catalogue of Life", "url": "https://www.catalogueoflife.org" },
-        { "title": "Encyclopaedia Britannica", "url": "https://www.britannica.com" }
+        {
+          "title": "Paleobiology Database",
+          "url": "https://paleobiodb.org"
+        },
+        {
+          "title": "Catalogue of Life",
+          "url": "https://www.catalogueoflife.org"
+        },
+        {
+          "title": "Encyclopaedia Britannica",
+          "url": "https://www.britannica.com"
+        }
+      ],
+      "keyFacts": [
+        {
+          "label": "Высота в холке",
+          "value": "около 3 м"
+        },
+        {
+          "label": "Последние популяции",
+          "value": "до 4 тыс. лет назад"
+        },
+        {
+          "label": "Питание",
+          "value": "растительноядный"
+        }
       ]
     }
   ]

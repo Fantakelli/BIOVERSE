@@ -97,6 +97,12 @@ export function validateOrganism(o, fileCategory) {
   if (!Array.isArray(o.features) || o.features.length < 2 || !o.features.every(isStr)) {
     err('features: нужен массив из 2+ строк');
   }
+  if (o.keyFacts !== undefined) {
+    const kf = o.keyFacts;
+    if (!Array.isArray(kf) || kf.length < 1 || kf.length > 4 || !kf.every((x) => x && isStr(x.label) && isStr(x.value))) {
+      err('keyFacts: массив из 1–4 объектов {label, value}');
+    }
+  }
   if (!Array.isArray(o.facts) || o.facts.length < 1 || !o.facts.every(isStr)) {
     err('facts: нужен массив из 1+ строк');
   }

@@ -7,6 +7,7 @@ import { organismCard, favButton } from '../components/card.js';
 import { sectionHead } from '../components/ui.js';
 import { heroArt, logoMark } from '../components/hero-art.js';
 import { search } from '../services/search.js';
+import { APP_VERSION, APP_STAGE } from '../version.js';
 
 function greeting(date = new Date()) {
   const h = date.getHours();
@@ -114,7 +115,9 @@ export function homePage({ data }) {
         <p>${esc(t('home.labText'))}</p>
         <span class="btn btn--earth">${esc(t('home.labCta'))}</span>
       </a>
-    </section>`;
+    </section>
+
+    <p class="app-version">${esc(t('home.version', { v: APP_VERSION, s: APP_STAGE }))}</p>`;
 
   return {
     nav: 'home',

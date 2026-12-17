@@ -12,13 +12,34 @@
       "tagline": "Самый распространённый культивируемый гриб.",
       "summary": "Шампиньон двуспоровый — шляпочный гриб, который выращивают в промышленных масштабах. Основная часть гриба — подземный мицелий из тонких нитей-гиф; то, что мы собираем и едим, — плодовое тело, в котором созревают споры.",
       "classification": {
-        "kingdom": ["Fungi", "Грибы"],
-        "division": ["Basidiomycota", "Базидиомицеты"],
-        "class": ["Agaricomycetes", "Агарикомицеты"],
-        "order": ["Agaricales", "Агариковые"],
-        "family": ["Agaricaceae", "Шампиньоновые"],
-        "genus": ["Agaricus", "Шампиньон"],
-        "species": ["Agaricus bisporus", "Шампиньон двуспоровый"]
+        "kingdom": [
+          "Fungi",
+          "Грибы"
+        ],
+        "division": [
+          "Basidiomycota",
+          "Базидиомицеты"
+        ],
+        "class": [
+          "Agaricomycetes",
+          "Агарикомицеты"
+        ],
+        "order": [
+          "Agaricales",
+          "Агариковые"
+        ],
+        "family": [
+          "Agaricaceae",
+          "Шампиньоновые"
+        ],
+        "genus": [
+          "Agaricus",
+          "Шампиньон"
+        ],
+        "species": [
+          "Agaricus bisporus",
+          "Шампиньон двуспоровый"
+        ]
       },
       "origin": "Естественный ареал — Европа и Северная Америка. Окультурен в Европе несколько веков назад.",
       "evolution": "Грибы — отдельное царство, по родству ближе к животным, чем к растениям. Базидиомицеты образуют споры на особых клетках — базидиях.",
@@ -40,18 +61,71 @@
       "anatomy": {
         "model": null,
         "structures": [
-          { "id": "mycelium", "nameRu": "Мицелий", "layer": "mycelium", "function": "Сеть гиф в субстрате: впитывает питательные вещества." },
-          { "id": "hypha", "nameRu": "Гифа", "layer": "hyphae", "function": "Тонкая нить с клеточными перегородками; образует тело гриба." },
-          { "id": "cap", "nameRu": "Шляпка", "layer": "fruitbody", "function": "Верхняя часть плодового тела; на нижней стороне расположены пластинки." },
-          { "id": "gills", "nameRu": "Пластинки", "layer": "fruitbody", "function": "Несут базидии, на которых созревают споры." },
-          { "id": "spores", "nameRu": "Споры", "layer": "spores", "function": "Расселяют гриб и дают начало новому мицелию." },
-          { "id": "chitin-wall", "nameRu": "Клеточная стенка с хитином", "layer": "cells", "function": "Прочная оболочка клетки гриба." }
+          {
+            "id": "mycelium",
+            "nameRu": "Мицелий",
+            "layer": "mycelium",
+            "function": "Сеть гиф в субстрате: впитывает питательные вещества."
+          },
+          {
+            "id": "hypha",
+            "nameRu": "Гифа",
+            "layer": "hyphae",
+            "function": "Тонкая нить с клеточными перегородками; образует тело гриба."
+          },
+          {
+            "id": "cap",
+            "nameRu": "Шляпка",
+            "layer": "fruitbody",
+            "function": "Верхняя часть плодового тела; на нижней стороне расположены пластинки."
+          },
+          {
+            "id": "gills",
+            "nameRu": "Пластинки",
+            "layer": "fruitbody",
+            "function": "Несут базидии, на которых созревают споры."
+          },
+          {
+            "id": "spores",
+            "nameRu": "Споры",
+            "layer": "spores",
+            "function": "Расселяют гриб и дают начало новому мицелию."
+          },
+          {
+            "id": "chitin-wall",
+            "nameRu": "Клеточная стенка с хитином",
+            "layer": "cells",
+            "function": "Прочная оболочка клетки гриба."
+          }
         ]
       },
       "sources": [
-        { "title": "Index Fungorum", "url": "https://www.indexfungorum.org" },
-        { "title": "MycoBank", "url": "https://www.mycobank.org" },
-        { "title": "Catalogue of Life", "url": "https://www.catalogueoflife.org" }
+        {
+          "title": "Index Fungorum",
+          "url": "https://www.indexfungorum.org"
+        },
+        {
+          "title": "MycoBank",
+          "url": "https://www.mycobank.org"
+        },
+        {
+          "title": "Catalogue of Life",
+          "url": "https://www.catalogueoflife.org"
+        }
+      ],
+      "keyFacts": [
+        {
+          "label": "Шляпка",
+          "value": "около 5–10 см в диаметре"
+        },
+        {
+          "label": "Питание",
+          "value": "сапротроф"
+        },
+        {
+          "label": "Размножение",
+          "value": "споры"
+        }
       ]
     },
     {
@@ -65,13 +139,34 @@
       "tagline": "Яркий ядовитый гриб, образующий микоризу с деревьями.",
       "summary": "Мухомор красный легко узнать по красной шляпке с белыми хлопьями. Он живёт в симбиозе с корнями деревьев — берёзы, сосны, ели: гриб помогает дереву получать воду и минеральные вещества, а дерево делится сахарами. Гриб ядовит.",
       "classification": {
-        "kingdom": ["Fungi", "Грибы"],
-        "division": ["Basidiomycota", "Базидиомицеты"],
-        "class": ["Agaricomycetes", "Агарикомицеты"],
-        "order": ["Agaricales", "Агариковые"],
-        "family": ["Amanitaceae", "Мухоморовые"],
-        "genus": ["Amanita", "Мухомор"],
-        "species": ["Amanita muscaria", "Мухомор красный"]
+        "kingdom": [
+          "Fungi",
+          "Грибы"
+        ],
+        "division": [
+          "Basidiomycota",
+          "Базидиомицеты"
+        ],
+        "class": [
+          "Agaricomycetes",
+          "Агарикомицеты"
+        ],
+        "order": [
+          "Agaricales",
+          "Агариковые"
+        ],
+        "family": [
+          "Amanitaceae",
+          "Мухоморовые"
+        ],
+        "genus": [
+          "Amanita",
+          "Мухомор"
+        ],
+        "species": [
+          "Amanita muscaria",
+          "Мухомор красный"
+        ]
       },
       "origin": "Родом из лесов Северного полушария. Внутри вида выделяют несколько близких форм и видов, поэтому его систематика уточняется.",
       "evolution": "Образование микоризы — древний тип симбиоза грибов и растений; он помог растениям осваивать бедные почвы.",
@@ -93,17 +188,65 @@
       "anatomy": {
         "model": null,
         "structures": [
-          { "id": "mycelium", "nameRu": "Мицелий", "layer": "mycelium", "function": "Подземная сеть гиф, соединённая с корнями деревьев." },
-          { "id": "mycorrhiza", "nameRu": "Микориза", "layer": "hyphae", "function": "Гифы оплетают корни дерева, обеспечивая обмен веществ." },
-          { "id": "cap", "nameRu": "Шляпка с хлопьями", "layer": "fruitbody", "function": "Защита пластинок; хлопья — остатки покрывала." },
-          { "id": "ring", "nameRu": "Кольцо на ножке", "layer": "fruitbody", "function": "Остаток частного покрывала, защищавшего пластинки." },
-          { "id": "spores", "nameRu": "Споры", "layer": "spores", "function": "Расселение гриба." }
+          {
+            "id": "mycelium",
+            "nameRu": "Мицелий",
+            "layer": "mycelium",
+            "function": "Подземная сеть гиф, соединённая с корнями деревьев."
+          },
+          {
+            "id": "mycorrhiza",
+            "nameRu": "Микориза",
+            "layer": "hyphae",
+            "function": "Гифы оплетают корни дерева, обеспечивая обмен веществ."
+          },
+          {
+            "id": "cap",
+            "nameRu": "Шляпка с хлопьями",
+            "layer": "fruitbody",
+            "function": "Защита пластинок; хлопья — остатки покрывала."
+          },
+          {
+            "id": "ring",
+            "nameRu": "Кольцо на ножке",
+            "layer": "fruitbody",
+            "function": "Остаток частного покрывала, защищавшего пластинки."
+          },
+          {
+            "id": "spores",
+            "nameRu": "Споры",
+            "layer": "spores",
+            "function": "Расселение гриба."
+          }
         ]
       },
       "sources": [
-        { "title": "Index Fungorum", "url": "https://www.indexfungorum.org" },
-        { "title": "MycoBank", "url": "https://www.mycobank.org" },
-        { "title": "Catalogue of Life", "url": "https://www.catalogueoflife.org" }
+        {
+          "title": "Index Fungorum",
+          "url": "https://www.indexfungorum.org"
+        },
+        {
+          "title": "MycoBank",
+          "url": "https://www.mycobank.org"
+        },
+        {
+          "title": "Catalogue of Life",
+          "url": "https://www.catalogueoflife.org"
+        }
+      ],
+      "keyFacts": [
+        {
+          "label": "Шляпка",
+          "value": "около 8–20 см в диаметре"
+        },
+        {
+          "label": "Питание",
+          "value": "микориза с деревьями"
+        },
+        {
+          "label": "Опасность",
+          "value": "ядовит"
+        }
       ]
     }
   ]

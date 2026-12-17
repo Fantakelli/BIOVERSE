@@ -12,11 +12,26 @@
       "tagline": "Вирус, заражающий бактерий, с «хвостом»-шприцем.",
       "summary": "Бактериофаг T4 — вирус, который заражает кишечную палочку. У него вытянутая головка (капсид) с двухцепочечной ДНК и сократительный хвост с «лапками», которыми он закрепляется на клетке и вводит в неё свой геном. Вне клетки вирус не растёт и не размножается.",
       "classification": {
-        "realm": ["Duplodnaviria", null],
-        "kingdom": ["Heunggongvirae", null],
-        "phylum": ["Uroviricota", null],
-        "class": ["Caudoviricetes", null],
-        "genus": ["Tequatrovirus", null]
+        "realm": [
+          "Duplodnaviria",
+          null
+        ],
+        "kingdom": [
+          "Heunggongvirae",
+          null
+        ],
+        "phylum": [
+          "Uroviricota",
+          null
+        ],
+        "class": [
+          "Caudoviricetes",
+          null
+        ],
+        "genus": [
+          "Tequatrovirus",
+          null
+        ]
       },
       "classificationNote": "Вирусы классифицируют по системе ICTV (Международный комитет по таксономии вирусов), которая отличается от системы для клеточных организмов. Названия таксонов регулярно пересматриваются.",
       "origin": "Бактериофаги открыты в начале XX века. T4 — один из «Т-чётных» фагов, на которых развивалась молекулярная биология.",
@@ -36,16 +51,61 @@
       "anatomy": {
         "model": null,
         "structures": [
-          { "id": "capsid", "nameRu": "Капсид (головка)", "layer": "capsid", "function": "Белковая оболочка, защищающая ДНК." },
-          { "id": "dna", "nameRu": "ДНК", "layer": "genome", "function": "Генетический материал вируса, плотно упакованный в капсид." },
-          { "id": "tail", "nameRu": "Сократительный хвост", "layer": "extras", "function": "Сокращается и вводит ДНК в клетку-хозяина." },
-          { "id": "base-plate", "nameRu": "Базальная пластинка", "layer": "extras", "function": "Закрепляется на поверхности бактерии." },
-          { "id": "tail-fibers", "nameRu": "Хвостовые нити", "layer": "extras", "function": "Узнают клетку-хозяина и прикрепляются к ней." }
+          {
+            "id": "capsid",
+            "nameRu": "Капсид (головка)",
+            "layer": "capsid",
+            "function": "Белковая оболочка, защищающая ДНК."
+          },
+          {
+            "id": "dna",
+            "nameRu": "ДНК",
+            "layer": "genome",
+            "function": "Генетический материал вируса, плотно упакованный в капсид."
+          },
+          {
+            "id": "tail",
+            "nameRu": "Сократительный хвост",
+            "layer": "extras",
+            "function": "Сокращается и вводит ДНК в клетку-хозяина."
+          },
+          {
+            "id": "base-plate",
+            "nameRu": "Базальная пластинка",
+            "layer": "extras",
+            "function": "Закрепляется на поверхности бактерии."
+          },
+          {
+            "id": "tail-fibers",
+            "nameRu": "Хвостовые нити",
+            "layer": "extras",
+            "function": "Узнают клетку-хозяина и прикрепляются к ней."
+          }
         ]
       },
       "sources": [
-        { "title": "ICTV — International Committee on Taxonomy of Viruses", "url": "https://ictv.global" },
-        { "title": "ViralZone (SIB)", "url": "https://viralzone.expasy.org" }
+        {
+          "title": "ICTV — International Committee on Taxonomy of Viruses",
+          "url": "https://ictv.global"
+        },
+        {
+          "title": "ViralZone (SIB)",
+          "url": "https://viralzone.expasy.org"
+        }
+      ],
+      "keyFacts": [
+        {
+          "label": "Размер",
+          "value": "порядка 100 нм"
+        },
+        {
+          "label": "Геном",
+          "value": "двухцепочечная ДНК"
+        },
+        {
+          "label": "Хозяин",
+          "value": "кишечная палочка"
+        }
       ]
     }
   ]

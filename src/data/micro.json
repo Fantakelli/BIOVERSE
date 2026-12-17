@@ -12,12 +12,30 @@
       "tagline": "Одноклеточный организм без постоянной формы тела.",
       "summary": "Амёба обыкновенная — одноклеточный эукариот, обитающий в пресной воде. У неё нет постоянной формы: клетка выпускает выросты цитоплазмы — ложноножки (псевдоподии), с их помощью движется и захватывает пищу.",
       "classification": {
-        "domain": ["Eukaryota", "Эукариоты"],
-        "clade": ["Amoebozoa", "Амёбозои"],
-        "class": ["Tubulinea", null],
-        "family": ["Amoebidae", null],
-        "genus": ["Amoeba", "Амёба"],
-        "species": ["Amoeba proteus", "Амёба обыкновенная"]
+        "domain": [
+          "Eukaryota",
+          "Эукариоты"
+        ],
+        "clade": [
+          "Amoebozoa",
+          "Амёбозои"
+        ],
+        "class": [
+          "Tubulinea",
+          null
+        ],
+        "family": [
+          "Amoebidae",
+          null
+        ],
+        "genus": [
+          "Amoeba",
+          "Амёба"
+        ],
+        "species": [
+          "Amoeba proteus",
+          "Амёба обыкновенная"
+        ]
       },
       "classificationNote": "Систематика протистов регулярно пересматривается; показаны основные ранги.",
       "origin": "Амёбозои — одна из крупных ветвей эукариот. Точное время возникновения конкретного вида неизвестно.",
@@ -39,17 +57,67 @@
       "anatomy": {
         "model": null,
         "structures": [
-          { "id": "membrane", "nameRu": "Клеточная мембрана", "layer": "surface", "function": "Ограничивает клетку; не имеет жёсткой оболочки." },
-          { "id": "nucleus", "nameRu": "Ядро", "layer": "nucleus", "function": "Хранит наследственную информацию." },
-          { "id": "cytoplasm", "nameRu": "Цитоплазма", "layer": "cytoplasm", "function": "Внутренняя среда клетки; делится на более плотный наружный и жидкий внутренний слои." },
-          { "id": "contractile-vacuole", "nameRu": "Сократительная вакуоль", "layer": "organelles", "function": "Выводит излишки воды." },
-          { "id": "food-vacuole", "nameRu": "Пищеварительная вакуоль", "layer": "organelles", "function": "Переваривает захваченную добычу." },
-          { "id": "pseudopodia", "nameRu": "Ложноножки", "layer": "locomotion", "function": "Выросты цитоплазмы для движения и захвата пищи." }
+          {
+            "id": "membrane",
+            "nameRu": "Клеточная мембрана",
+            "layer": "surface",
+            "function": "Ограничивает клетку; не имеет жёсткой оболочки."
+          },
+          {
+            "id": "nucleus",
+            "nameRu": "Ядро",
+            "layer": "nucleus",
+            "function": "Хранит наследственную информацию."
+          },
+          {
+            "id": "cytoplasm",
+            "nameRu": "Цитоплазма",
+            "layer": "cytoplasm",
+            "function": "Внутренняя среда клетки; делится на более плотный наружный и жидкий внутренний слои."
+          },
+          {
+            "id": "contractile-vacuole",
+            "nameRu": "Сократительная вакуоль",
+            "layer": "organelles",
+            "function": "Выводит излишки воды."
+          },
+          {
+            "id": "food-vacuole",
+            "nameRu": "Пищеварительная вакуоль",
+            "layer": "organelles",
+            "function": "Переваривает захваченную добычу."
+          },
+          {
+            "id": "pseudopodia",
+            "nameRu": "Ложноножки",
+            "layer": "locomotion",
+            "function": "Выросты цитоплазмы для движения и захвата пищи."
+          }
         ]
       },
       "sources": [
-        { "title": "NCBI Taxonomy", "url": "https://www.ncbi.nlm.nih.gov/taxonomy" },
-        { "title": "Catalogue of Life", "url": "https://www.catalogueoflife.org" }
+        {
+          "title": "NCBI Taxonomy",
+          "url": "https://www.ncbi.nlm.nih.gov/taxonomy"
+        },
+        {
+          "title": "Catalogue of Life",
+          "url": "https://www.catalogueoflife.org"
+        }
+      ],
+      "keyFacts": [
+        {
+          "label": "Размер",
+          "value": "десятые доли мм"
+        },
+        {
+          "label": "Движение",
+          "value": "ложноножки"
+        },
+        {
+          "label": "Размножение",
+          "value": "деление клетки"
+        }
       ]
     },
     {
@@ -63,13 +131,34 @@
       "tagline": "Одноклеточное существо с тысячами ресничек.",
       "summary": "Инфузория-туфелька — одноклеточный организм размером около 0,2–0,3 мм. Клетка покрыта ресничками, которые работают согласованно и несут её вперёд, а к ротовой впадине гонят бактерий.",
       "classification": {
-        "domain": ["Eukaryota", "Эукариоты"],
-        "clade": ["Alveolata", "Альвеоляты"],
-        "phylum": ["Ciliophora", "Инфузории"],
-        "class": ["Oligohymenophorea", null],
-        "family": ["Parameciidae", null],
-        "genus": ["Paramecium", "Парамеции"],
-        "species": ["Paramecium caudatum", "Инфузория-туфелька"]
+        "domain": [
+          "Eukaryota",
+          "Эукариоты"
+        ],
+        "clade": [
+          "Alveolata",
+          "Альвеоляты"
+        ],
+        "phylum": [
+          "Ciliophora",
+          "Инфузории"
+        ],
+        "class": [
+          "Oligohymenophorea",
+          null
+        ],
+        "family": [
+          "Parameciidae",
+          null
+        ],
+        "genus": [
+          "Paramecium",
+          "Парамеции"
+        ],
+        "species": [
+          "Paramecium caudatum",
+          "Инфузория-туфелька"
+        ]
       },
       "classificationNote": "Систематика протистов регулярно пересматривается; показаны основные ранги.",
       "origin": "Инфузории — древняя группа протистов. Точное время возникновения вида неизвестно.",
@@ -91,17 +180,67 @@
       "anatomy": {
         "model": null,
         "structures": [
-          { "id": "pellicle", "nameRu": "Пелликула", "layer": "surface", "function": "Упругая оболочка клетки, сохраняет форму." },
-          { "id": "macronucleus", "nameRu": "Макронуклеус", "layer": "nucleus", "function": "Большое ядро: управляет работой клетки." },
-          { "id": "micronucleus", "nameRu": "Микронуклеус", "layer": "nucleus", "function": "Малое ядро: участвует в половом процессе." },
-          { "id": "oral-groove", "nameRu": "Ротовая впадина", "layer": "organelles", "function": "Через неё в клетку попадают бактерии." },
-          { "id": "contractile-vacuoles", "nameRu": "Сократительные вакуоли", "layer": "organelles", "function": "Выводят из клетки лишнюю воду." },
-          { "id": "cilia", "nameRu": "Реснички", "layer": "locomotion", "function": "Обеспечивают движение клетки и ток воды к ротовой впадине." }
+          {
+            "id": "pellicle",
+            "nameRu": "Пелликула",
+            "layer": "surface",
+            "function": "Упругая оболочка клетки, сохраняет форму."
+          },
+          {
+            "id": "macronucleus",
+            "nameRu": "Макронуклеус",
+            "layer": "nucleus",
+            "function": "Большое ядро: управляет работой клетки."
+          },
+          {
+            "id": "micronucleus",
+            "nameRu": "Микронуклеус",
+            "layer": "nucleus",
+            "function": "Малое ядро: участвует в половом процессе."
+          },
+          {
+            "id": "oral-groove",
+            "nameRu": "Ротовая впадина",
+            "layer": "organelles",
+            "function": "Через неё в клетку попадают бактерии."
+          },
+          {
+            "id": "contractile-vacuoles",
+            "nameRu": "Сократительные вакуоли",
+            "layer": "organelles",
+            "function": "Выводят из клетки лишнюю воду."
+          },
+          {
+            "id": "cilia",
+            "nameRu": "Реснички",
+            "layer": "locomotion",
+            "function": "Обеспечивают движение клетки и ток воды к ротовой впадине."
+          }
         ]
       },
       "sources": [
-        { "title": "NCBI Taxonomy", "url": "https://www.ncbi.nlm.nih.gov/taxonomy" },
-        { "title": "Catalogue of Life", "url": "https://www.catalogueoflife.org" }
+        {
+          "title": "NCBI Taxonomy",
+          "url": "https://www.ncbi.nlm.nih.gov/taxonomy"
+        },
+        {
+          "title": "Catalogue of Life",
+          "url": "https://www.catalogueoflife.org"
+        }
+      ],
+      "keyFacts": [
+        {
+          "label": "Размер",
+          "value": "около 0,2–0,3 мм"
+        },
+        {
+          "label": "Движение",
+          "value": "реснички"
+        },
+        {
+          "label": "Ядра",
+          "value": "макро- и микронуклеус"
+        }
       ]
     }
   ]
