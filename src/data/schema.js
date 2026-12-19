@@ -50,6 +50,10 @@ export const CATEGORY_SYSTEMS = {
 export const RECONSTRUCTED_CATEGORIES = ['ancient', 'extinct'];
 export const CERTAINTY = ['confirmed', 'inferred', 'hypothetical'];
 
+// Статус слоя Anatomy Lab: ready — есть настоящая 3D-геометрия этого слоя, planned — слой в разработке.
+export const LAYER_STATUSES = ['ready', 'planned'];
+export const MODEL_KINDS = ['schematic', 'scan', 'reconstruction'];
+
 const isStr = (v) => typeof v === 'string' && v.trim().length > 0;
 
 /**
@@ -127,8 +131,31 @@ export function validateOrganism(o, fileCategory) {
   if (!an || typeof an !== 'object') {
     err('anatomy: отсутствует');
   } else {
-    if (an.model !== null && !(isStr(an.model) && /\.(glb|gltf)$/i.test(an.model))) {
-      err('anatomy.model: null или путь к .glb/.gltf');
+    if (an.model !== null && !(isStr(an.model) && /^models\/[\w./-]+\.glb$/i.test(an.model))) {
+      err('anatomy.model: null или путь вида models/имя.glb');
+    }
+    if (an.model) {
+      const mi = an.modelInfo;
+      if (!mi || typeof mi !== 'object') err('anatomy.modelInfo обязателен, если задана 3D-модель (автор, источник, лицензия)');
+      else {
+        for (const k of ['title', 'author', 'source', 'license']) if (!isStr(mi[k])) err(`anatomy.modelInfo.${k} отсутствует`);
+        if (!MODEL_KINDS.includes(mi.kind)) err(`anatomy.modelInfo.kind: ${MODEL_KINDS.join('/')}`);
+        if (!Number.isInteger(mi.version) || mi.version < 1) err('anatomy.modelInfo.version: целое число от 1');
+        if (!Number.isInteger(mi.sizeBytes) || mi.sizeBytes < 1) err('anatomy.modelInfo.sizeBytes: размер файла в байтах');
+        if (mi.licenseUrl !== undefined && !/^https:\/\//.test(mi.licenseUrl)) err('anatomy.modelInfo.licenseUrl должен начинаться с https://');
+      }
+    } else if (an.modelInfo !== undefined) {
+      err('anatomy.modelInfo указан без anatomy.model');
+    }
+    if (an.layerStatus !== undefined) {
+      if (!an.layerStatus || typeof an.layerStatus !== 'object') err('anatomy.layerStatus: объект {слой: ready|planned}');
+      else {
+        for (const [layer, st] of Object.entries(an.layerStatus)) {
+          if (sys && !sys.layers.includes(layer)) err(`anatomy.layerStatus: слой «${layer}» недопустим для системы «${o.system}»`);
+          if (!LAYER_STATUSES.includes(st)) err(`anatomy.layerStatus.${layer}: ${LAYER_STATUSES.join('/')}`);
+          if (st === 'ready' && !an.model) err(`anatomy.layerStatus.${layer}: слой «ready» невозможен без 3D-модели`);
+        }
+      }
     }
     if (!Array.isArray(an.structures) || an.structures.length < 3) {
       err('anatomy.structures: нужно минимум 3 структуры');
@@ -143,9 +170,20 @@ export function validateOrganism(o, fileCategory) {
         if (seen.has(s.id)) err(`anatomy: повторяется id структуры «${s.id}»`);
         seen.add(s.id);
         if (sys && !sys.layers.includes(s.layer)) err(`anatomy: слой «${s.layer}» недопустим для системы «${o.system}»`);
+        if (s.parts !== undefined) {
+          if (!an.model) err(`anatomy: у структуры «${s.id}» указаны parts, но у организма нет 3D-модели`);
+          if (!Array.isArray(s.parts) || !s.parts.length || !s.parts.every(isStr)) err(`anatomy: parts структуры «${s.id}» — непустой массив имён узлов`);
+        }
         if (mustHaveCertainty && !CERTAINTY.includes(s.certainty)) {
           err(`anatomy: у структуры «${s.id}» нужна степень достоверности (${CERTAINTY.join('/')})`);
         }
+      }
+    }
+  }
+  if (an && an.layerStatus && Array.isArray(an.structures)) {
+    for (const [layer, st] of Object.entries(an.layerStatus)) {
+      if (st === 'ready' && !an.structures.some((x) => x && x.layer === layer && Array.isArray(x.parts) && x.parts.length)) {
+        err(`anatomy.layerStatus.${layer}: слой «ready», но ни у одной его структуры нет parts`);
       }
     }
   }

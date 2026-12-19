@@ -1,3 +1,3 @@
 // Версия приложения; показывается на главной, чтобы после обновления было видно, что новые файлы попали в сборку.
-export const APP_VERSION = '0.2.0';
-export const APP_STAGE = 2;
+export const APP_VERSION = '0.3.0';
+export const APP_STAGE = 3;

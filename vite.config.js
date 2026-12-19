@@ -6,6 +6,6 @@ export default defineConfig({
   build: {
     target: 'es2018',
     outDir: 'dist',
-    chunkSizeWarningLimit: 600,
+    chunkSizeWarningLimit: 900 // чанк Three.js (3D-просмотр) загружается лениво, только в Anatomy Lab,
   },
 });

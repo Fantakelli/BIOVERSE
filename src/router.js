@@ -23,6 +23,7 @@ const ROUTES = [
 let view = null;
 let data = null;
 let token = 0;
+let cleanup = null; // освобождение ресурсов страницы (например, WebGL-контекста 3D-просмотра)
 
 export function parseHash(hash = location.hash) {
   const raw = hash.replace(/^#/, '') || '/';
@@ -63,13 +64,20 @@ async function render({ keepScroll = false } = {}) {
     }
   }
   if (my !== token) return;
+  if (cleanup) {
+    try { cleanup(); } catch (err) { console.error(err); }
+    cleanup = null;
+  }
   view.innerHTML = page.html;
   view.classList.remove('view-enter');
   void view.offsetWidth; // перезапуск анимации появления
   view.classList.add('view-enter');
   document.title = page.title && page.title !== 'BIOVERSE' ? `${page.title} — BIOVERSE` : 'BIOVERSE';
   setActiveNav(page.nav);
-  if (page.mount) page.mount(view);
+  if (page.mount) {
+    const c = page.mount(view);
+    cleanup = typeof c === 'function' ? c : null;
+  }
   window.scrollTo(0, keepScroll ? scrollY : 0);
 }
 

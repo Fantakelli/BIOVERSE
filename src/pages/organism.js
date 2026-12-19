@@ -99,7 +99,7 @@ export function organismPage({ params, data }) {
 
     <div class="actions">
       <a class="btn btn--earth btn--block" href="#/lab/${esc(o.id)}">${icon('layers', { size: 20 })}${esc(t('org.studyAnatomy'))}</a>
-      <p class="actions__hint">${esc(t('org.anatomyHint', { s: o.anatomy.structures.length, l: layersCount }))}</p>
+      <p class="actions__hint">${esc(t(o.anatomy.model ? 'org.anatomyHint3d' : 'org.anatomyHint', { s: o.anatomy.structures.length, l: layersCount }))}</p>
       <button type="button" class="btn btn--ghost btn--block fav-toggle ${on ? 'is-fav' : ''}" data-action="fav" data-id="${esc(o.id)}" aria-pressed="${on}">
         ${icon('heart', { size: 20 })}<span data-fav-label>${esc(t(on ? 'fav.remove' : 'fav.add'))}</span>
       </button>
