@@ -1,7 +1,7 @@
 name: Preview (GitHub Pages)
 
-# Необязательный workflow: публикует собранное приложение на GitHub Pages,
-# чтобы открыть BIOVERSE в браузере телефона. Запускается после успешной распаковки ZIP.
+# Собирает проект, проверяет его в настоящем браузере и публикует на GitHub Pages.
+# Запускается после успешной распаковки ZIP и вручную (Run workflow).
 on:
   workflow_run:
     workflows: ["Unpack ZIP"]
@@ -18,24 +18,79 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  deploy:
+  build:
     if: ${{ github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success' }}
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - name: Сборка
+      - name: Установка зависимостей
+        run: npm install --no-audit --no-fund
+      - name: Проверка данных и 3D-моделей
+        run: npm run validate
+      - name: Сборка (Vite)
+        run: npm run build
+      - name: Размеры сборки
         run: |
-          npm install --no-audit --no-fund
-          npm run build
+          {
+            echo "## Размер сборки"
+            echo ""
+            echo "| Файл | Размер | gzip |"
+            echo "|---|---|---|"
+            for f in dist/assets/*.js dist/assets/*.css dist/models/*.glb; do
+              [ -f "$f" ] || continue
+              raw=$(stat -c %s "$f"); gz=$(gzip -9 -c "$f" | wc -c)
+              echo "| $(basename "$f") | $((raw/1024)) КБ | $((gz/1024)) КБ |"
+            done
+          } >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dist
+          path: dist
+
+  # Проверка Anatomy Lab в Chromium с настоящим Three.js. Красный крестик здесь не мешает публикации,
+  # но показывает, что 3D работает не так, как задумано. Подробности в сводке запуска (Summary).
+  verify:
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: dist
+          path: dist
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Установка Playwright и Chromium
+        run: |
+          pip install playwright pillow
+          python -m playwright install --with-deps chromium
+      - name: Проверка Anatomy Lab в браузере
+        env:
+          EXPECT_LAZY: '1'
+          OUT: e2e-out
+        run: python scripts/e2e-3d.py dist
+      - name: Снимки экрана
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: e2e-screenshots
+          path: e2e-out
+          if-no-files-found: ignore
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - id: deployment
         uses: actions/deploy-pages@v4
